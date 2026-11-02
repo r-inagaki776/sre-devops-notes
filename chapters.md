@@ -1,6 +1,8 @@
 # 章ごとの索引（6部20章）
 
-各章の内容は要約せず、主要概念と書いてある場所だけを示す。core-concepts.md は概念の正本、misconceptions-and-antipatterns.md は誤解・処方の正本。
+各章の内容は要約せず、主要概念と書いてある場所だけを示す。
+
+core-concepts.md は概念の正本、misconceptions-and-antipatterns.md は誤解・処方の正本。
 
 ## 第I部 DevOps とは何か
 
