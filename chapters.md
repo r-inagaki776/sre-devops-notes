@@ -9,7 +9,7 @@ DevOps は考え方と働き方であり、ツールではない。ツールを�
 定義、文化への処方箋、唯一の正解はない、フォークモデル、古い見方と新しい見方、DevOps コンパクト。詳細は core-concepts.md。
 
 ### 第3章 DevOps の歴史
-開発者＝運用者だった時代から、ソフトウェア工学の誕生（1968）、商用ソフトと標準化、ネットワーク時代、運用コミュニティ（USENIX/LISA）、Web 時代、開発方法論の増殖、OSS と商用サービスの並存、Agile Infrastructure（2008）、「10+ Deploys a Day」（2009）、devopsdays Ghent（2009）、State of DevOps Report まで。結論は「成果（デプロイ回数）に固執せず、人とプロセス、そして Why に焦点を移せ」。有名講演の副題「Dev & Ops Cooperation」が見落とされたことが象徴的。
+開発者＝運用者だった時代から、ソフトウェア工学の誕生（1968）、商用ソフトと標準化、ネットワーク時代、運用コミュニティ（USENIX/LISA）、Web 時代、開発方法論の増殖、OSS と商用サービスの並存、Agile Infrastructure（2008）、「10+ Deploys per Day: Dev and Ops Cooperation at Flickr」（Allspaw & Hammond、Velocity 2009）、devopsdays Ghent（2009）、State of DevOps Report まで。結論は「成果（デプロイ回数）に固執せず、人とプロセス、そして Why に焦点を移せ」。この講演の副題「Dev and Ops Cooperation」が見落とされたことが象徴的。
 
 ### 第4章 基礎用語と概念
 用語集。開発方法論（ウォーターフォール、アジャイル、スクラム）、運用方法論（ITIL、COBIT）、システム方法論（リーン）、開発・リリース・デプロイ概念（VCS、TDD、CI、CD、継続的デプロイ、MVP）、インフラ概念（構成管理、クラウド、インフラ自動化、アーティファクト管理、コンテナ）、文化的概念（レトロスペクティブ、ポストモーテム、ブレームレスネス、組織学習）。
