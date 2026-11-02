@@ -143,7 +143,25 @@ core-concepts.md の概念を、各章でどう具体化しているかの詳細
 
 ## 事例：GOV.UK と Target（第14章）
 
-- GOV.UK：明示的な7原則を掲げる（個別の原則は原著を参照）。
+- GOV.UK：Government Digital Service が7つのデジタル原則を明示している（p.282）。
+
+  1. デジタルを既定とする（Digital by default）
+  2. 利用者を第一にする（Putting users first）
+  3. 歩みから学ぶ（Learning from the journey）
+  4. 信頼のネットワークを築く（Building a network of trust）
+  5. 障壁を取り除く（Moving barriers aside）
+  6. 技術リーダーが活躍できる環境を作る（Creating an environment for technology leaders to flourish）
+  7. 全部を自分でやらない（できない）（Don't do everything yourself (you can't)）
+
+  本は、この原則に価値観と禁止事項が明示されている例として挙げている。
+
+  「利用者を第一にする」は価値観で、エンジニアが新しいツールやアーキテクチャを試したい欲求より利用者を優先することを示す。
+
+  「全部を自分でやらない」は禁止事項にあたる。
+
+  禁止事項より肯定的に書かれた価値観の方が多い点にも注目している。
+
+  GDS はこのデジタル原則とは別に、10 のデザイン原則も定めている。
 - Target：複数チームが別々に始めて合流。
 
   社内 devopsdays、コーチ制度、オープンラボ、自動化ハッカソン。
