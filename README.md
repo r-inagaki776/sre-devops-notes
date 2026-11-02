@@ -33,6 +33,7 @@ DevOps はツールでも職種でもチームでもなく、文化的なムー�
 - [chapters.md](chapters.md) — 6部20章の章ごとの要点
 - [misconceptions-and-antipatterns.md](misconceptions-and-antipatterns.md) — 誤解・アンチパターン・トラブルシューティング項目
 - [organization-case-study.md](organization-case-study.md) — メンバーの立場で組織に根付かせるときの読み方、マネージャー層が空席の場合、組織構造の評価
+- [for-managers.md](for-managers.md) — マネージャー／リーダーとして求められること（本がマネジメント側に割り当てている責務の整理）
 
 ## 読み方のメモ
 
