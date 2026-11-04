@@ -1,8 +1,8 @@
-# 本書を貫く概念
+# 主要な概念
 
-概念の説明の正本。
+この本の主要な概念の説明をまとめたページ。
 
-誤解・アンチパターン・トラブルシューティングの処方は misconceptions-and-antipatterns.md が正本。
+誤解・アンチパターン・トラブルシューティングへの対処は misconceptions-and-antipatterns.md にまとめている。
 
 章との対応は chapters.md の索引を参照。
 
