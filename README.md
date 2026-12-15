@@ -87,3 +87,14 @@ DevOps はツールでも職種でもチームでもなく、文化的なムー�
 本は後者から始めて前者を引き出す、という順番を想定している。
 
 メンバー側は for-members.md、マネージャー側は for-managers.md にまとめている。
+
+## SRE ノート
+
+- [SREの考え方](sre/sre-concepts.md)
+- [SRE信頼性のピラミッド](sre/sre-reliability-pyramid.md)
+- [SREのアンチパターン](sre/sre-antipatterns.md)
+- [SRE雑記](sre/sre-misc-notes.md)
+- [SRE文化](sre/sre-culture.md)
+- [SRE KPI](sre/sre-kpi.md)
+- [SRE文化導入フレームワーク](sre/sre-adoption-framework.md)
+- [SREing — Reliabilityを考え続けるための問い](sre/sreing-reliability-questions.md)
