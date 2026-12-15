@@ -20,6 +20,6 @@ SREの考え方などをまとめていきます
 - [SRE雑記](sre-misc-notes.md)
 - [SRE 文化導入の組織非依存フレームワーク](sre-adoption-framework.md)
 - [SREing — Reliabilityを考え続けるための問い](sreing-reliability-questions.md)
-- [Effective DevOps 読書ノート](../README.md)
+- [Effective DevOps 読書ノート](../effective-devops/README.md)
 
 ---
